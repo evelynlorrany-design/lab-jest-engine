@@ -20,7 +20,7 @@ describe('OrderProcessor - Mocks e Stubs', () => {
         jest.clearAllMocks();
     });
 
-    // ── Validação de Entrada (Guard Clauses) ──────────────────────────────
+   
 
     describe('Validação de Entrada (Guard Clauses)', () => {
         test('Deve rejeitar a promise se user for null', async () => {
@@ -40,7 +40,7 @@ describe('OrderProcessor - Mocks e Stubs', () => {
         });
     });
 
-    // ── Caminho Feliz (pagamento aprovado) ────────────────────────────────
+  
 
     describe('Caminho Feliz (pagamento aprovado)', () => {
         test('Deve retornar { status: SUCCESS } e enviar recibo com dados corretos', async () => {
@@ -60,8 +60,7 @@ describe('OrderProcessor - Mocks e Stubs', () => {
         });
     });
 
-    // ── Caminho de Recusa (pagamento negado) ──────────────────────────────
-
+    
     describe('Caminho de Recusa (pagamento negado)', () => {
         test('Deve lançar erro e notificar o usuário sem enviar recibo', async () => {
             // Arrange
@@ -78,7 +77,7 @@ describe('OrderProcessor - Mocks e Stubs', () => {
         });
     });
 
-    // ── Falha de Infraestrutura (erro de rede) ────────────────────────────
+    
 
     describe('Falha de Infraestrutura (erro de rede)', () => {
         test('Deve propagar o erro de timeout se o gateway lançar exceção', async () => {

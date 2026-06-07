@@ -7,8 +7,7 @@ describe('DiscountService - Regras de Negócio e Limites', () => {
         discountService = new DiscountService();
     });
 
-    // ── Validação de Entradas ──────────────────────────────────────────────
-
+   
     describe('Validação de Entradas', () => {
         test('Deve lançar erro se o valor for negativo', () => {
             expect(() => discountService.calculate(-10, 'VIP')).toThrow('Valor da compra inválido');
@@ -39,7 +38,7 @@ describe('DiscountService - Regras de Negócio e Limites', () => {
         });
     });
 
-    // ── Cliente Não Cadastrado ─────────────────────────────────────────────
+   
 
     describe('Cliente Não Cadastrado', () => {
         test('Deve retornar 0 para tipo de cliente desconhecido', () => {
@@ -55,7 +54,7 @@ describe('DiscountService - Regras de Negócio e Limites', () => {
         });
     });
 
-    // ── Regras VIP ────────────────────────────────────────────────────────
+  
 
     describe('Regras VIP', () => {
         test('Deve retornar 10% de desconto para VIP com compra abaixo de R$1000', () => {
@@ -67,8 +66,7 @@ describe('DiscountService - Regras de Negócio e Limites', () => {
         });
     });
 
-    // ── Regras REGULAR ────────────────────────────────────────────────────
-
+   
     describe('Regras REGULAR', () => {
         test('Deve retornar 0 de desconto para REGULAR com compra abaixo de R$500', () => {
             expect(discountService.calculate(300, 'REGULAR')).toBe(0);
@@ -79,7 +77,7 @@ describe('DiscountService - Regras de Negócio e Limites', () => {
         });
     });
 
-    // ── Análise de Valor Limite (test.each) ───────────────────────────────
+    
 
     describe('Análise de Valor Limite - Teste Parametrizado', () => {
         test.each([

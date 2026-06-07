@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<coverage generated="1780681672884" clover="3.2.0">
-  <project timestamp="1780681672884" name="All files">
+<coverage generated="1780857100438" clover="3.2.0">
+  <project timestamp="1780857100438" name="All files">
     <metrics statements="18" coveredstatements="18" conditionals="18" coveredconditionals="18" methods="3" coveredmethods="3" elements="39" coveredelements="39" complexity="0" loc="18" ncloc="18" packages="1" files="2" classes="2"/>
     <file name="DiscountService.js" path="D:\OneDrive - MSFT\EVELYN\EVELYN - IFPB\3° ano\Testes\lab-jest-engine\src\DiscountService.js">
       <metrics statements="8" coveredstatements="8" conditionals="12" coveredconditionals="12" methods="1" coveredmethods="1"/>
